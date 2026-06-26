@@ -1,0 +1,22 @@
+[project]
+name = "pdf-diff"
+version = "0.1.0"
+description = "Command-line tool to compare two PDF documents line by line"
+requires-python = ">=3.9"
+dependencies = [
+    "pdfplumber>=0.11",
+    "click>=8.0",
+]
+
+[project.scripts]
+pdf-diff = "pdf_diff.cli:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+    "reportlab>=5.0.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
