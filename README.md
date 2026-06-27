@@ -1,5 +1,7 @@
 # pdf-diff
 
+![Architecture](docs/architecture.svg)
+
 A command-line PDF utility with two subcommands:
 
 | Command | Description |
